@@ -1,1 +1,218 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OUR UNIVERSE.exe</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #080808;
+  color: white;
+  font-family: monospace;
+  overflow-x: hidden;
+}
+
+.screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  background:
+    radial-gradient(ellipse at center, #351014 0%, #10090b 45%, #050505 100%);
+}
+
+.system {
+  color: #e33b43;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 35px;
+}
+
+h1 {
+  font-size: clamp(35px, 10vw, 65px);
+  line-height: 1;
+  margin: 0;
+  letter-spacing: 3px;
+  text-shadow: 3px 0 #a71924, -3px 0 #39090d;
+  animation: glitch 2s infinite;
+}
+
+.exe {
+  color: #e53945;
+}
+
+.subtitle {
+  color: #aaa;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-top: 20px;
+}
+
+.line {
+  width: 75%;
+  max-width: 320px;
+  height: 1px;
+  background: #a51d28;
+  margin: 35px 0;
+  box-shadow: 0 0 12px #e53945;
+}
+
+.description {
+  color: #ccc;
+  max-width: 330px;
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+button {
+  margin-top: 35px;
+  background: #a51d28;
+  color: white;
+  border: 1px solid #f15a63;
+  padding: 15px 35px;
+  font-family: monospace;
+  font-size: 14px;
+  letter-spacing: 3px;
+  cursor: pointer;
+  box-shadow: 0 0 18px #8b1722;
+}
+
+button:active {
+  background: #e53945;
+}
+
+.menu {
+  display: none;
+  width: 100%;
+  max-width: 400px;
+}
+
+.menu h2 {
+  color: #e53945;
+  letter-spacing: 5px;
+}
+
+.menu button {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  background: #171012;
+  border: 1px solid #76202a;
+  text-align: left;
+}
+
+.menu button:hover {
+  background: #47131a;
+}
+
+.small {
+  color: #777;
+  font-size: 10px;
+  margin-top: 35px;
+}
+
+@keyframes glitch {
+  0%, 90%, 100% {
+    transform: translate(0);
+  }
+  92% {
+    transform: translate(3px, -2px);
+  }
+  94% {
+    transform: translate(-3px, 2px);
+  }
+  96% {
+    transform: translate(2px, 1px);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="screen" id="intro">
+
+  <div class="system">● SYSTEM ONLINE ●</div>
+
+  <h1>OUR<br>UNIVERSE<span class="exe">.exe</span></h1>
+
+  <div class="subtitle">
+    A SPECIAL JOURNEY FOR ANTHONY
+  </div>
+
+  <div class="line"></div>
+
+  <p class="description">
+    Tres meses, incontables recuerdos
+    y un universo que todavía nos queda
+    por descubrir.
+  </p>
+
+  <button onclick="startGame()">PRESS START</button>
+
+  <div class="small">INITIALIZING EXPERIENCE...</div>
+
+</section>
+
+<section class="screen menu" id="mainMenu">
+
+  <div class="system">● CONNECTION ESTABLISHED ●</div>
+
+  <h2>WELCOME, ANTHONY</h2>
+
+  <p class="description">
+    Tu aventura comienza aquí.
+    Hay archivos esperando ser descubiertos.
+  </p>
+
+  <div class="line"></div>
+
+  <button onclick="showMessage('STORY MODE')">
+    STORY MODE
+  </button>
+
+  <button onclick="showMessage('OUR MEMORIES')">
+    OUR MEMORIES
+  </button>
+
+  <button onclick="showMessage('SPECIAL MISSIONS')">
+    SPECIAL MISSIONS
+  </button>
+
+  <button onclick="showMessage('EXTRAS')">
+    EXTRAS
+  </button>
+
+  <button onclick="showMessage('FINAL TRANSMISSION')">
+    FINAL TRANSMISSION
+  </button>
+
+  <p class="small">OUR UNIVERSE · VERSION 03.00</p>
+
+</section>
+
+<script>
+function startGame() {
+  document.getElementById("intro").style.display = "none";
+  document.getElementById("mainMenu").style.display = "flex";
+}
+
+function showMessage(section) {
+  alert(section + "\n\nEsta misión estará disponible próximamente...");
+}
+</script>
+
+</body>
+</html>
+
